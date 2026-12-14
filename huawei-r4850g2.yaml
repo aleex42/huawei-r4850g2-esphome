@@ -350,7 +350,7 @@ interval:
     then:
     - lambda: |-
         std::vector< uint8_t > data5 { 0,0,0,0,0,0,0,0 };
-        if( id(mode).state == "online" ) {
+        if( id(mode).current_option() == "online" ) {
           id(can1)->send_data(0x108040FE, 1, data5);  
         }
 
